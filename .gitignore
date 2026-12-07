@@ -1,0 +1,9 @@
+# 金鑰絕對不能上傳
+.streamlit/secrets.toml
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.DS_Store
