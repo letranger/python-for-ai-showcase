@@ -4,7 +4,7 @@ import streamlit as st
 
 st.title("🤖 AI 疫情助手")
 st.write("先用 Pandas 把某一年的數字整理好，再交給語言模型用白話說明。")
-st.info("這一頁用的是校內的語言模型，只能在校內網路使用；在家或用行動網路時按鈕會失敗。")
+st.info("這一頁用的是校內的語言模型 EXO-LLM，回答僅供參考。")
 
 df = pd.read_csv("data/dengue_tainan.csv")
 df["月"] = pd.to_datetime(df["發病日"]).dt.month
